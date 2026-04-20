@@ -1,0 +1,180 @@
+h1 {
+list-style-type: none;
+display: flex;
+background-color: #1F2937;
+font-family: Arial;
+font-size: 36px;
+font-weight: 900;
+padding: 20px;
+gap: 40px;
+align-items: center;
+justify-content: center;
+margin: 0;
+}
+h2 {
+    display:flex;
+    background-color: #1F2937;
+    color: white;
+    margin:0;
+    padding-left:380px;
+    padding-right: 380px;
+    justify-content: space-between;
+}
+h3 {
+    margin-top:0;
+    margin:0;
+}
+h4 {
+    display: flex;
+    flex-direction: row;
+    font-size: 36px;
+    margin: 0;
+    font-weight: 300;
+    align-items: center;
+    padding-left: 800px;
+    background-color: lightgrey;
+    height: 200px;
+}
+h5 {
+    margin: 0;
+    background-color: white;
+}
+
+.logo {
+display: flex;
+font-size: 24px;
+background-color: #1F2937;
+justify-items: center;
+font-family: Roboto;
+ color: white;
+list-style-type: none;
+padding-left: 25vh;
+width: 50%;
+justify-content: flex-start;
+
+}
+
+.links {
+display: flex;
+flex-direction: row;
+gap: 16px;
+font-size: 18px;
+color: white;
+padding-right: 10vh;
+justify-content: flex-end;
+width: 100%;
+
+}
+
+.button-container {
+    display: flex;
+    border-radius: 6px;
+    margin:0;
+    padding: 8px 8px;
+    white-space: pre-line;
+    border-bottom: 28px;
+    background-color: #007bff;
+    width: fit-content;
+}
+.button {
+    all: unset !important;
+    margin: 0;
+    white-space: pre-line;
+}
+
+.placeholder {
+    display: flex;
+    width: auto;
+    height: 200px;
+    background: #6d7f9a;
+    align-items: center;
+}
+.hero-text {
+    font-size: 48px;
+    font-weight: 900;
+}
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    white-space: pre-line;
+    margin-top: 0;
+    padding-top: 0;    
+}
+.subtext1,subtext2,subtext3,subtext4 {
+    display: flex;
+    flex-direction: row;
+}
+.random {
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 36px;
+}
+.images{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+}
+.h3.p {
+    display:flex;
+    white-space: pre-line;
+}
+.blue-border-image {
+    display: flex;
+    flex-direction: row;
+    border: 3px solid blue;
+    justify-items: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+.godofthunder {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.calltoaction {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-items: center;
+    padding-top: 40px;
+    padding-left: 180px;
+    justify-self: anchor-center;
+    height: 150px;
+    width: 1050px;
+    margin-top: 50px;
+    background-color: deepskyblue;
+}
+.one {
+    display: flex;
+    font-weight: bolder;
+    font-size: 30px;
+    margin-bottom: 0;
+}
+.two {
+    display: flex;
+    width: fit-content;
+    margin-top:0;
+    margin-bottom: 0;
+    font-size: 30px;
+    font-weight: lighter;
+}
+.buton {
+    display: flex;
+    flex-direction: row;
+    border: 2px white;
+    margin-top: -44px;
+    padding-right: 45px;
+    align-self: end;
+    width: fit-content;
+}
+.signup {
+    display: flex;
+    flex-direction: row;
+    padding-left: 40px;
+    padding-right: 40px;
+    justify-items: flex-end;
+}
